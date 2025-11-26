@@ -1,0 +1,45 @@
+.purchases-container {
+  min-height: calc(100vh - 70px);
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.purchases-container h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.purchases-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  text-align: center;
+  line-height: 1.8;
+  color: #555;
+}
+
+.purchases-content p {
+  margin: 1rem 0;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .purchases-container {
+    padding: 1rem;
+  }
+
+  .purchases-container h1 {
+    font-size: 2rem;
+  }
+
+  .purchases-content {
+    padding: 1.5rem;
+  }
+}
